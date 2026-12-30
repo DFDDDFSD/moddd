@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "ru.punchylite.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ItemInHandRendererMixin", "HumanoidModelMixin", "QuadrupedModelMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
